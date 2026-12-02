@@ -1,6 +1,6 @@
 # Lavanderia_Gupo-2
 ### Actividad de PDN en grupo
-###desarrollará una aplicación web completa en Django a partir de un caso de negocio, que se encuentra en la sección de su grupo
+desarrollará una aplicación web completa en Django a partir de un caso de negocio, que se encuentra en la sección de su grupo
   GRUPO 2  ·  LAVANDERÍA
 Lavandería "Burbujas Express"
 Caso
